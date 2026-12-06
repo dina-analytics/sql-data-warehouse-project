@@ -126,4 +126,4 @@ Hi, I'm **Dina**, an aspiring data scientist with a background in ERP implementa
 
 - LinkedIn: [www.linkedin.com/in/dina-fouad-753557274]
 - GitHub: [dina-analytics](https://github.com/dina-analytics)
-- Email: [your email]
+- Email: [dinafouad549@gmail.com]
