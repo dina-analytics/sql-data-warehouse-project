@@ -2,6 +2,8 @@
 
 Welcome to the **Data Warehouse and Analytics Project** repository! 
 
+> **Status:** In progress. Requirements and architecture design are complete; the Bronze, Silver, and Gold layers are being built next.
+
 ---
 
 ## Project Overview
@@ -29,6 +31,25 @@ Businesses often keep customer, product, and sales data in separate systems that
 
 ---
 
+## Project Planning and Management
+
+The project was planned and tracked in **Notion** using an epic and task structure, and the architecture and data flow diagrams were drawn in **Draw.io**. Every layer follows the same workflow: **Analyze, Code, Validate, Document, Commit**.
+
+![Notion project board](docs/notion_project_board.png)
+
+| # | Epic | Key tasks | Status |
+|---|---|---|---|
+| 1 | Requirements Analysis | Analyze and understand the requirements | Done |
+| 2 | Design Data Architecture | Choose the data management approach, design the layers, draw the architecture | Done |
+| 3 | Project Initialization | Create detailed tasks in Notion, define naming conventions, create the Git repo and structure, create the database and schemas | In progress |
+| 4 | Build Bronze Layer | Analyze source systems, code data ingestion, validate completeness and schema, document the data flow, commit code | Planned |
+| 5 | Build Silver Layer | Explore the data, code data cleansing, validate corrections, document and version in Git, commit code | Planned |
+| 6 | Build Gold Layer | Explore business objects, code data integration, validate integration, draw the star schema model, create the data catalog | Planned |
+
+*Status as of [date]. Updated as the project progresses.*
+
+---
+
 ## Data Sources
 
 | Source | Format | Content |
@@ -42,15 +63,17 @@ Businesses often keep customer, product, and sales data in separate systems that
 
 ---
 
-## Project Steps
+## Project Epics
 
-1. **Requirements and design:** defined the sources, the layers, and the target data model.
-2. **Bronze layer:** created tables and loaded the raw CSV files using `BULK INSERT` into the Bronze schema, with no transformations.
-3. **Silver layer:** cleaned and standardized the data: [for example, removed duplicates, handled NULLs, trimmed text, standardized codes and dates, derived new columns].
-4. **Gold layer:** built views that integrate CRM and ERP data into a star schema (fact and dimension views).
-5. **Data quality checks:** wrote SQL tests to validate keys, duplicates, NULLs, and consistency between layers.
-6. **Analytics:** wrote SQL queries to answer business questions on [customers, products, and sales].
-7. **Documentation:** documented the architecture, data model, naming conventions, and data catalog.
+- [x] Requirements analysis
+- [x] Data architecture design (medallion approach, layers, Draw.io diagram)
+- [x] Project planning in Notion and naming conventions
+- [ ] Repository structure, database, and schemas
+- [ ] Bronze layer: ingest raw ERP and CRM CSV files
+- [ ] Silver layer: clean and standardize the data
+- [ ] Gold layer: star-schema views for analytics
+- [ ] Data quality checks and documentation (data catalog)
+- [ ] Analytical SQL queries and insights
 
 ---
 
@@ -116,8 +139,7 @@ sql-data-warehouse-project/
 
 ## Tools and Skills
 
-SQL Server, T-SQL, SSMS, ETL design, data cleaning, data modeling (star schema), medallion architecture, data quality testing, Git and GitHub.
-
+SQL Server, T-SQL, SSMS, Notion (project planning), Draw.io (architecture diagrams), ETL design, data cleaning, data modeling (star schema), medallion architecture, data quality testing, Git and GitHub.
 ---
 
 ## About Me
