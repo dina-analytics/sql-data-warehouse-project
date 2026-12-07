@@ -41,7 +41,7 @@ The project was planned and tracked in **Notion** using an epic and task structu
 |---|---|---|---|
 | 1 | Requirements Analysis | Analyze and understand the requirements | Done |
 | 2 | Design Data Architecture | Choose the data management approach, design the layers, draw the architecture | Done |
-| 3 | Project Initialization | Create detailed tasks in Notion, define naming conventions, create the Git repo and structure, create the database and schemas | In progress |
+| 3 | Project Initialization | Create detailed tasks in Notion, define naming conventions, create the Git repo and structure, create the database and schemas | Done |
 | 4 | Build Bronze Layer | Analyze source systems, code data ingestion, validate completeness and schema, document the data flow, commit code | Planned |
 | 5 | Build Silver Layer | Explore the data, code data cleansing, validate corrections, document and version in Git, commit code | Planned |
 | 6 | Build Gold Layer | Explore business objects, code data integration, validate integration, draw the star schema model, create the data catalog | Planned |
