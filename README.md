@@ -142,6 +142,14 @@ sql-data-warehouse-project/
 SQL Server, T-SQL, SSMS, Notion (project planning), Draw.io (architecture diagrams), ETL design, data cleaning, data modeling (star schema), medallion architecture, data quality testing, Git and GitHub.
 ---
 
+## Credits
+
+I built this project while following the SQL Data Warehouse project from Data With Baraa's free SQL course. The datasets, project brief, and planning template come from the course. The course's original repository is [DataWithBaraa/sql-data-warehouse-project](https://github.com/DataWithBaraa/sql-data-warehouse-project) (MIT License).
+
+**What I did myself:** [ wrote and tested the SQL scripts, added extra data quality checks, built a Power BI dashboard on the Gold layer, wrote my own analysis queries and insights].
+
+---
+
 ## About Me
 
 Hi, I'm **Dina**, an aspiring data scientist with a background in ERP implementation. I used to gather requirements and turn business processes into working systems. Now I use SQL, Python, and machine learning to turn business data into decisions. I'm currently building skills in data modeling, machine learning, and AI agents, and this is one of my portfolio projects.
@@ -149,3 +157,9 @@ Hi, I'm **Dina**, an aspiring data scientist with a background in ERP implementa
 - LinkedIn: [www.linkedin.com/in/dina-fouad-753557274]
 - GitHub: [dina-analytics](https://github.com/dina-analytics)
 - Email: [dinafouad549@gmail.com]
+
+---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
