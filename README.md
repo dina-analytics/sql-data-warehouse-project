@@ -75,7 +75,7 @@ The Bronze layer stores the raw source data exactly as received, with no transfo
 | Script | What it does |
 |---|---|
 | [`ddl_bronze.sql`](scripts/bronze/ddl_bronze.sql) | Creates the six Bronze tables (drops and recreates them if they exist) |
-| [`proc_load_bronze.sql`](scripts/bronze/proc_load_bronze.sql) | Stored procedure `bronze.data_load`: truncates each table and loads its CSV with `BULK INSERT` |
+| [`proc_load_bronze.sql`](scripts/bronze/load_bronze.sql) | Stored procedure `bronze.data_load`: truncates each table and loads its CSV with `BULK INSERT` |
  
 **How the load procedure works**
 - **Full refresh:** each table is truncated before loading, so reruns never create duplicate rows.
@@ -146,9 +146,10 @@ sql-data-warehouse-project/
 ├── datasets/          # Source CSV files (ERP and CRM)
 ├── docs/              # Architecture, data model, data catalog, naming conventions
 ├── scripts/
-│   ├── bronze/        # Raw data load scripts
-│   ├── silver/        # Cleaning and transformation scripts
-│   └── gold/          # Star-schema views
+│   ├── init_database.sql    # Creates the DataWarehouse database and schemas
+│   ├── bronze/              # ddl_bronze.sql, load_bronze.sql
+│   ├── silver/              # Cleaning and transformation scripts
+│   └── gold/                # Star-schema views
 ├── tests/             # Data quality checks
 └── README.md
 ```
@@ -163,8 +164,8 @@ sql-data-warehouse-project/
 
 **Steps**
 1. Clone the repository.
-2. Create the database and the `bronze`, `silver`, and `gold` schemas.
-3. Update the file paths in the Bronze load script to point to your local `datasets` folder.
+2. Run [`scripts/init_database.sql`](scripts/init_database.sql) to create the `DataWarehouse` database and the `bronze`, `silver`, and `gold` schemas.
+3. **Update the 6 file paths** inside `scripts/bronze/load_bronze.sql`
 4. Run the scripts in order: Bronze, Silver, Gold.
 5. Run the quality checks in `tests/`.
 6. Query the Gold views.
@@ -186,7 +187,7 @@ I built this project while following the SQL Data Warehouse project from Data Wi
 
 ## About Me
 
-Hi, I'm **Dina**, an aspiring data scientist with a background in ERP implementation. I used to gather requirements and turn business processes into working systems. Now I use SQL, Python, and machine learning to turn business data into decisions. I'm currently building skills in data modeling, machine learning, and AI agents, and this is one of my portfolio projects.
+Hi, I'm **Dina**, an aspiring data scientist with a background in ERP implementation and Business Analaysis. I used to gather requirements and turn business processes into working systems. Now I use SQL, Python, and machine learning to turn business data into decisions. I'm currently building skills in data modeling, machine learning, and AI agents, and this is one of my portfolio projects.
 
 - LinkedIn: [www.linkedin.com/in/dina-fouad-753557274]
 - GitHub: [dina-analytics](https://github.com/dina-analytics)
