@@ -10,7 +10,7 @@ Purpose:
     store raw data exactly as received from the source systems (CSV files).
 
 Prerequisites:
-    - The DataWarehouse database exists.
+    - The data_warehouse database exists.
     - The bronze schema exists.
 
 WARNING:
