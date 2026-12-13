@@ -167,7 +167,8 @@ WHERE sls_sales != sls_quantity * sls_price
 =========================================================================== */
 
 -- Birthdates that are too old or in the future
-SELECT bdate
+-- Observed: birthdates between 1916 and 1919 exist. Decision: kept as-is
+-- in Silver, pending a business rule. Future dates are set to NULL.SELECT bdate
 FROM bronze.erp_cust_az12
 WHERE bdate < '1920-01-01' OR bdate > GETDATE();
 
