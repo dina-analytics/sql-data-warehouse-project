@@ -35,9 +35,12 @@ Transformations applied:
         - Recalculates sls_price (sales / quantity) when it is missing or
           not positive.
 
-    silver.erp_cust_az12
+      silver.erp_cust_az12
         - Removes the 'NAS' prefix from cid so it matches the CRM keys.
         - Birthdates in the future -> NULL.
+        - Birthdates before 1920-01-01 are NOT handled. They are kept as-is,
+          because treating them is a business rule (see the known issues
+          in tests/quality_checks_silver.sql).
         - Gender standardized to Female / Male / 'N/A'.
 
     silver.erp_loc_a101
